@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Hasan Muhammad</h1>
+<h1 align="center">Hi 👋, I'm Hasan </h1>
 <h3 align="center">A passionate software engineer from pakistan</h3>
 
 <img align="right" alt="coding" width="400" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTc9PuDP7lEunQa2Udn2Bm-gvLk72p54b0XnjJJ_51hsw&s=10">
