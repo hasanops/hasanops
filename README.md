@@ -1,5 +1,4 @@
-![logo](<img width="2048" height="768" alt="image" src="https://github.com/user-attachments/assets/dcd7ccf8-bd46-44d9-9b80-bf955b214ea0" />
-)
+![logo](img.png)
 <h1 align="center">Hi 👋, I'm Hasan </h1>
 <h3 align="center">A passionate software engineer from pakistan</h3>
 
